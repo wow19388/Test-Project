@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e9f4ef"><title>EVERWALK — 끝없는 산책</title>
+  <link rel="stylesheet" href="style.css"><script src="game.js" defer></script>
+</head>
+<body>
+  <canvas id="world" aria-label="장애물을 점프해서 피하는 끝없는 산책 게임"></canvas>
+  <header>
+    <a class="brand" href="index.html" aria-label="에버워크 홈"><span class="brand-icon">e</span>EVERWALK<span class="edition">A LITTLE EVERY DAY</span></a>
+    <div class="tools"><button id="sound" aria-label="효과음 켜기" title="효과음">♪<span class="slash">╱</span></button><button id="pause" aria-label="일시정지" title="일시정지 (P)">Ⅱ</button></div>
+  </header>
+  <div class="trail-label"><span class="line"></span><span id="trailName">고요한 숲길</span><span class="chapter" id="chapter">/ 01</span></div>
+  <div class="journey"><span id="nextUnlock">60 m · 높은 장애물 등장</span><div class="journey-track"><div id="journeyFill"></div></div><span id="mechanic">SPACE 점프 · 두 번 눌러 더블 점프</span></div>
+  <div class="scoreboard"><div><span class="label">이번 산책</span><strong><span id="distance">0</span><small>m</small></strong><span id="pace" class="pace">속도 1.00×</span></div><div class="best"><span class="label">최고 기록</span><strong><span id="best">0</span><small>m</small></strong></div></div>
+  <section id="overlay" class="overlay" aria-live="polite">
+    <span class="eyebrow" id="eyebrow">TAKE A BREATH. TAKE A STEP.</span>
+    <h1 id="heading">조금 더,<br><em>멀리.</em></h1>
+    <p id="description">목적지는 없어도 괜찮아요.<br>가볍게 뛰어넘고, 나만의 속도로 걸어요.</p>
+    <button id="start" class="start">산책 시작하기 <span>⏵</span></button>
+    <span class="start-hint" id="startHint">SPACE 키로도 시작할 수 있어요</span>
+  </section>
+  <div id="milestone" class="milestone" aria-live="polite"></div>
+  <div class="landscape-note"><span class="note-dot"></span><span>바람이 머무는 숲<br><strong>어디까지 걸어볼까요?</strong></span></div>
+  <footer><div class="instructions"><span class="key">SPACE</span><span class="or">/</span><span class="key">↑</span><span>점프</span><span class="divider"></span><span class="desktop-tip">두 번: 더블 점프 · ↓ 누르기: 숙이기</span><span class="mobile-tip">터치: 점프 · ↓ 누르기: 숙이기</span></div><span class="footer-note">ONE STEP AT A TIME.</span></footer>
+  <button id="touchJump" aria-label="점프" class="touch-jump">↑</button>
+  <button id="touchDuck" aria-label="누르고 있는 동안 숙이기" class="touch-duck">↓</button>
+</body>
+</html>
